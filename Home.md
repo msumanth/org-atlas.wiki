@@ -1,0 +1,2 @@
+Welcome to the org-atlas wiki!
+A system that maps how work actually gets done across an organization into a knowledge graph, then uses that graph to say what AI can automate, at what cost, and at what risk.
